@@ -1,0 +1,19 @@
+/* index.css — Minimal global resets applied before App.css */
+
+/* Prevent FOUC (Flash of Unstyled Content) with base background */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f7f5f2;
+}
+
+/* Focus visible for accessibility — only show ring on keyboard focus */
+:focus-visible {
+  outline: 2px solid #c0392b;
+  outline-offset: 2px;
+}
+
+/* Remove focus ring for mouse users */
+:focus:not(:focus-visible) {
+  outline: none;
+}
